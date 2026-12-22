@@ -1,0 +1,12 @@
+{
+  "_comment": "Experiment defaults; command-line flags override these settings.",
+  "fc_select":     {"seed": 40404040, "reps": 15, "popbias_reps": 3},
+  "fc_components": {"seed_data": 93, "seed_missing": 94, "reps": 4},
+  "clean_eval":    {"seed": 51515151},
+  "interval_val":  {"seed": 61616161, "reps": 25},
+  "final_sim":     {"seed": 71717171, "reps_primary": 200, "reps_secondary": 50, "reps_ml": 30},
+  "ablation_sens": {"seed": 81818181, "reps": 30},
+  "realdata":      {"seed": 91919191, "reps": 8, "bootstrap": 40, "n_sim": 2000, "mc_draws": 200},
+  "wine":          {"seed": 12121212, "reps": 8, "bootstrap": 40, "n_sim": 2000, "mc_draws": 100},
+  "jobs": 2
+}
