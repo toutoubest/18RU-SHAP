@@ -1,6 +1,6 @@
 # RU-SHAP
 
-Code accompanying *Robust Conditional SHAP under Missingness and Contamination: Sensitivity Intervals and Attribution Reliability* by Lingling Zhang.
+Code accompanying *Robust Conditional SHAP under Missingness and Contamination: Sensitivity Intervals and Attribution Reliability*.
 
 RU-SHAP estimates Gaussian conditional SHAP values using incomplete and contaminated background data. It also provides contamination-aware sensitivity intervals and an attribution reliability diagnostic.
 
