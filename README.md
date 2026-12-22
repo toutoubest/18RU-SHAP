@@ -44,7 +44,7 @@ The complete experiments can take considerable time. For a small end-to-end run,
 REPS=1 JOBS=1 bash scripts/run_all.sh
 ```
 
-This example is for checking the workflow, not reproducing the full numerical results. Individual experiments support options such as `--reps`, `--jobs` and `--out`; use `--help` for the available arguments. Defaults and random seeds are in `configs/experiments.json`.
+This example is for checking the workflow, not reproducing the full numerical results. Individual experiments support options such as `-reps`, `-jobs` and `-out`; use `-help` for the available arguments. Defaults and random seeds are in `configs/experiments.json`.
 
 | Directory | Contents |
 | --- | --- |
@@ -55,7 +55,6 @@ This example is for checking the workflow, not reproducing the full numerical re
 | `tests/` | Unit and regression tests |
 | `data/` | Dataset instructions and checksums |
 
-Results are written to `results/` and tables and figures to `manuscript_assets/`. These directories and downloaded datasets are excluded from the repository.
 
 ## Scope
 
